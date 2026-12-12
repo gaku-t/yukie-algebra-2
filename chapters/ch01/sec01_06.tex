@@ -1,0 +1,110 @@
+\begin{ans}{1.6.1}
+  定理1.6.3 (中国式剰余定理) (3) の$\phi$の全射性の証明と同様にする.
+  $f = x \in I_1$, $g = -x + 1 \in I_2$をとると$f + g = 1$であり,
+  $a = 1$, $b = 2$に対して$ag + bf = x + 1$が条件を満たすものとなる.
+\end{ans}
+
+\begin{ans}{1.6.2}
+  前問と同様に, $f = -x^2 - y^2 \in I_1$, $g = x^2 + y^2 + 1$をとると$f + g = 1$であり,
+  $a = 1$, $b = 2$に対して$ag + bf = -x^2 - y^2 + 1$が条件を満たすものとなる.
+\end{ans}
+
+\begin{ans}{1.6.3}
+  $x^2 + 1$を$x + 1$でわると,
+  \begin{align*}
+    x^2 + 1 = (x - 1) \cdot (x + 1) + 2
+  \end{align*}
+  さらに (一般にはユークリッド互除法により) $1 = 1 \cdot 3 + (-1) \cdot 2$であるから,
+  \begin{align*}
+    1 &= 1 \cdot 3 + (-1) \cdot ((x^2 + 1) - (x - 1) \cdot (x + 1)) \\
+      &= (1 \cdot 3 + (-1) \cdot (x^2 + 1)) + (x - 1) \cdot (x + 1) \\
+      &= (-x^2 + 2) + (x^2 - 1)
+  \end{align*}
+  そこで, 前問と同様に, $f = -x^2 + 2 \in I_1$, $g = x^2 - 1 \in I_2$ととれば$f + g = 1$であり,
+  $a = x, b = 1$に対して$ag + bf = x^3 - x^2 - x + 2$が条件を満たす.
+\end{ans}
+
+\begin{ans}{1.6.4}
+  写像 $\phi \colon \mathbb{Z}[\sqrt{-5}] \to \mathbb{F}_3 \times \mathbb{F}_3$ を
+  \[
+    \phi(a + b\sqrt{-5}) = (\overline{a + b},\ \overline{a - b})
+  \]
+  と定める. これは明らかに全射であり, また環準同型である.
+  実際, $\phi(x + y) = \phi(x) + \phi(y)$ はほぼ明らかであり,
+  $-5 \equiv 1 \bmod 3$ に注意すると
+  \begin{align*}
+    \phi((a_1 + b_1\sqrt{-5})(a_2 + b_2\sqrt{-5}))
+    &= \phi((a_1 a_2 - 5 b_1 b_2) + (a_1 b_2 + a_2 b_1)\sqrt{-5}) \\
+    &= (\overline{a_1 a_2 + b_1 b_2 + a_1 b_2 + a_2 b_1},\
+        \overline{a_1 a_2 + b_1 b_2 - a_1 b_2 - a_2 b_1}) \\
+    &= (\overline{(a_1 + b_1)(a_2 + b_2)},\ \overline{(a_1 - b_1)(a_2 - b_2)}) \\
+    &= (\overline{a_1 + b_1},\ \overline{a_1 - b_1}) \cdot (\overline{a_2 + b_2},\ \overline{a_2 - b_2}) \\
+    &= \phi(a_1 + b_1\sqrt{-5}) \cdot \phi(a_2 + b_2\sqrt{-5}).
+  \end{align*}
+  また $\phi(1) = (\overline{1 + 0},\ \overline{1 - 0}) = 1_{\mathbb{F}_3 \times \mathbb{F}_3}$ である.
+  さらに
+  \begin{align*}
+    a + b\sqrt{-5} \in \mathrm{Ker}\,\phi
+    &\iff \overline{a + b} = \overline{0} \text{ かつ } \overline{a - b} = \overline{0} \\
+    &\iff a,\ b \in 3\mathbb{Z} \\
+    &\iff a + b\sqrt{-5} \in (3)
+  \end{align*}
+  より $\mathrm{Ker}\,\phi = (3)$ なので, 準同型定理より
+  \[
+    \mathbb{Z}[\sqrt{-5}]/(3) \cong \mathbb{F}_3 \times \mathbb{F}_3
+  \]
+  である.
+\end{ans}
+
+\begin{ans}{1.6.5}
+  $f + (xy) \in \mathbb{C}[x,y]/(xy)$ が自然な写像により
+  $(\overline{0},\ \overline{1}) \in \mathbb{C}[x,y]/(x) \times \mathbb{C}[x,y]/(y)$
+  にうつるとすると, $f = xg = yh + 1$ ($g, h \in \mathbb{C}[x,y]$) と書けるが,
+  ここに $x = y = 0$ を代入すると $0 = 1$ となり矛盾.
+  よって $(\overline{0},\ \overline{1})$ は自然な写像の像に含まれず,
+  この写像は全射ではない.
+\end{ans}
+
+\begin{ans}{1.6.6}
+  まず次の補題を示す.
+
+  \medskip
+  補題: $A \times B$ の任意のイデアル $I$ は, $A$ のあるイデアル $I_A$ と
+  $B$ のあるイデアル $I_B$ によって $I = I_A \times I_B$ と書ける.
+
+  \medskip
+  (補題の証明) 自然な全射準同型 $A \times B \to A$ による $I$ の像 $I_A$ は
+  イデアルである. $A \times B \to B$ についても同様で, これによる $I$ の像を
+  $I_B$ とおく. 明らかに $I \subset I_A \times I_B$.
+  また $(a, b) \in I_A \times I_B$ に対して, $(a, b') \in I$ となる $b' \in B$ が
+  存在するが, $I$ がイデアルであることから
+  \[
+    (a, 0) = (1, 0) \cdot (a, b') \in I.
+  \]
+  同様に $(0, b) \in I$ も成り立つので, $(a, b) = (a, 0) + (0, b) \in I$ である.
+  したがって $I = I_A \times I_B$. (補題の証明終)
+
+  \medskip
+  $A \times B$ のイデアル $I$ が素イデアルであるとする. 定義を言い換えれば,
+  \[
+    (a_0 a_1,\ b_0 b_1) \in I \text{ ならば } (a_0, b_0) \in I
+    \text{ または } (a_1, b_1) \in I
+  \]
+  となる. $(a, b) \in I$ を任意にとり, $a_0 = a$, $a_1 = 1$, $b_0 = 1$,
+  $b_1 = b$ とすれば,
+  \[
+    (a, 1) \in I \text{ または } (1, b) \in I
+  \]
+  である.
+
+  $(a, 1) \in I$ の場合, $(0, 1) = (0, 1) \cdot (a, 1) \in I$ であるから,
+  補題の $I_B$ が $1$ を含み, $I = I_A \times B$ の形になる.
+  再び $I$ が素イデアルであることを用いると, $(a_0 a_1, 1) \in I_A \times B$
+  ならば $(a_0, 1) \in I_A \times B$ または $(a_1, 1) \in I_A \times B$ が
+  成り立つ. これは $I_A$ が素イデアルであることを意味する
+  ($I \neq A \times B$ より $I_A \neq A$ であることにも注意する).
+  よって $\mathfrak{p} = I_A$ として $I = \mathfrak{p} \times B$ の形である.
+
+  $(1, b) \in I$ の場合は, 同様にして $B$ の素イデアル $\mathfrak{q} = I_B$ に
+  より $I = A \times \mathfrak{q}$ となる.
+\end{ans}
