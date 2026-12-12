@@ -1,0 +1,46 @@
+\begin{ans}{1.5.1}
+  $\partial_xf = 3x^2 - 2y$, $\partial_yf = -2x + 3y^2$である.
+
+  (1) $f(a) = f(1, 1) = 0$であるから, $f(a_1 + b_1\varepsilon, a_2 + b_2\varepsilon) = 0$は,
+  \begin{align*}
+    \partial_xf(a)b_1 + \partial_yf(a)b_2 = b_1 + b_2 = 0
+  \end{align*}
+  と同値である. よってこれを満たす$(b_1, b_2)$は
+  \begin{align*}
+    \{ (b_1, b_2) \in \mathbb{C}^2 \mid b_1 + b_2 = 0 \}.
+  \end{align*}
+
+  (2) $f(a) = f(0, 0) = 0$であるから, $f(a_1 + b_1\varepsilon, a_2 + b_2\varepsilon) = 0$は,
+  \begin{align*}
+    \partial_xf(a)b_1 + \partial_yf(a)b_2 = 0
+  \end{align*}
+  と同値であるが, これは恒等的に成り立つので,
+  すべての$(b_1, b_2) \in \mathbb{C}^2$が条件を満たす.
+\end{ans}
+
+\begin{ans}{1.5.2}
+  (1) $\partial_xf = z$, $\partial_yf = -2y$, $\partial_zf = x$
+  と$f(a) = f(1, 2, 4) = 0$より,
+  $f(a_1 + b_1\varepsilon, a_2 + b_2\varepsilon, a_3 + b_3\varepsilon) = 0$は,
+  \begin{align*}
+    \partial_xf(a)b_1 + \partial_yf(a)b_2 + \partial_zf(a)b_3 = 4b_1 - 4b_2 + b_3 = 0
+  \end{align*}
+  と同値である. よってこれを満たす$(b_1, b_2, b_3)$は
+  \begin{align*}
+    \{ (b_1, b_2, b_3) \in \mathbb{C}^3 \mid 4b_1 - 4b_2 + b_3 = 0 \}.
+  \end{align*}
+
+  (2) $f$は(1)と同じで$f(a) = f(0, 0, 0) = 0$も成り立ち,
+  \begin{align*}
+    \partial_xf(a)b_1 + \partial_yf(a)b_2 + \partial_zf(a)b_3 = 0
+  \end{align*}
+  は恒等的に成り立つ. よってすべての$(b_1, b_2, b_3) \in \mathbb{C}^3$が条件を満たす.
+
+  (3) $f(a) = f(1, 0, 0) = 0$より,
+  $f(a_1 + b_1\varepsilon, a_2 + b_2\varepsilon, a_3 + b_3\varepsilon) = 0$は,
+  \begin{align*}
+    \partial_xf(a)b_1 + \partial_yf(a)b_2 + \partial_zf(a)b_3 = 0
+  \end{align*}
+  と同値であるが, $\partial_xf = y^2$, $\partial_yf = 2xy$, $\partial_zf = -2z$
+  よりこれは恒等的に成り立つのですべての$(b_1, b_2, b_3) \in \mathbb{C}^3$が条件を満たす.
+\end{ans}
